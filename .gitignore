@@ -1,0 +1,13 @@
+# Virtual environment: only works on your own computer
+.venv/
+
+# Files that Python creates itself
+__pycache__/
+
+# Data, results and figures stay on your computer
+data/
+results/
+figures/
+
+# Files of the operating system
+.DS_Store
